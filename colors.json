@@ -1,0 +1,153 @@
+{
+  "collections": [
+    {
+      "id": "test",
+      "name": "Colori di prova",
+      "colors": [
+        {
+          "id": "test-red-01",
+          "name": "TEST-RED-01",
+          "type": "spot",
+          "hex": "#D71920",
+          "cmyk": [
+            0,
+            100,
+            85,
+            0
+          ],
+          "note": "Rosso di test"
+        },
+        {
+          "id": "test-blue-01",
+          "name": "TEST-BLUE-01",
+          "type": "spot",
+          "hex": "#1769AA",
+          "cmyk": [
+            85,
+            55,
+            0,
+            0
+          ],
+          "note": "Blu di test"
+        },
+        {
+          "id": "test-green-01",
+          "name": "TEST-GREEN-01",
+          "type": "process",
+          "hex": "#3D7A55",
+          "cmyk": [
+            70,
+            10,
+            70,
+            20
+          ],
+          "note": "Verde di test"
+        },
+        {
+          "id": "test-yellow-01",
+          "name": "TEST-YELLOW-01",
+          "type": "process",
+          "hex": "#F4C542",
+          "cmyk": [
+            0,
+            15,
+            75,
+            0
+          ],
+          "note": "Giallo di test"
+        },
+        {
+          "id": "test-orange-01",
+          "name": "TEST-ORANGE-01",
+          "type": "spot",
+          "hex": "#E87525",
+          "cmyk": [
+            0,
+            65,
+            90,
+            0
+          ],
+          "note": "Arancio di test"
+        },
+        {
+          "id": "test-violet-01",
+          "name": "TEST-VIOLET-01",
+          "type": "process",
+          "hex": "#6C4AB6",
+          "cmyk": [
+            70,
+            80,
+            0,
+            0
+          ],
+          "note": "Viola di test"
+        },
+        {
+          "id": "test-black-01",
+          "name": "TEST-BLACK-01",
+          "type": "process",
+          "hex": "#202020",
+          "cmyk": [
+            0,
+            0,
+            0,
+            90
+          ],
+          "note": "Nero di test"
+        },
+        {
+          "id": "test-white-01",
+          "name": "TEST-WHITE-01",
+          "type": "process",
+          "hex": "#F5F5F2",
+          "cmyk": [
+            0,
+            0,
+            2,
+            4
+          ],
+          "note": "Bianco di test"
+        }
+      ]
+    },
+    {
+      "id": "labels",
+      "name": "Colori etichette",
+      "colors": [
+        {
+          "id": "label-green-01",
+          "name": "ETICHETTA-VERDE-01",
+          "type": "spot",
+          "hex": "#496A58",
+          "cmyk": [
+            32,
+            0,
+            18,
+            58
+          ],
+          "note": "Segnaposto per una futura etichetta"
+        },
+        {
+          "id": "label-cream-01",
+          "name": "ETICHETTA-CREMA-01",
+          "type": "process",
+          "hex": "#E8DEC6",
+          "cmyk": [
+            0,
+            4,
+            15,
+            9
+          ],
+          "note": "Segnaposto per carta naturale"
+        },
+        {
+          "id": "colore-1796198406089",
+          "name": "pum",
+          "type": "spot",
+          "hex": "#CE5738",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

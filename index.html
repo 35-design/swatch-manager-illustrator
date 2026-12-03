@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Swatch Manager</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div><h1>Swatch Manager</h1></div>
+    <button id="refreshButton" class="icon-button" title="Ricarica colori" aria-label="Ricarica colori">↻</button>
+  </header>
+  <div class="search-area">
+    <label class="sr-only" for="searchInput">Cerca colori o raccolte</label>
+    <input id="searchInput" type="search" placeholder="Cerca colori o raccolte…" autocomplete="off" />
+    <div class="manage-actions"><button id="newCollectionButton" type="button" disabled>+ Raccolta</button><button id="newColorButton" type="button" disabled>+ Colore</button><button id="newGradientButton" type="button" disabled>+ Sfumatura</button></div>
+  </div>
+  <main id="collections" aria-label="Raccolte colore"></main>
+  <section id="details" class="details" role="dialog" aria-labelledby="detailTitle" hidden></section>
+  <dialog id="editor" aria-labelledby="editorTitle">
+    <form id="editorForm">
+      <h2 id="editorTitle"></h2>
+      <div id="editorFields"></div>
+      <p id="editorError" role="alert"></p>
+      <div class="editor-actions"><button id="cancelEditorButton" type="button">Annulla</button><button type="submit" class="save-button">Salva</button></div>
+    </form>
+  </dialog>
+  <dialog id="deleteDialog" aria-labelledby="deleteTitle" aria-describedby="deleteMessage deleteScope">
+    <h2 id="deleteTitle">Conferma eliminazione</h2>
+    <p id="deleteMessage"></p>
+    <p id="deleteScope">La cancellazione riguarda solo Swatch Manager. I campioni già nei documenti Illustrator rimangono disponibili.</p>
+    <p id="deleteError" role="alert"></p>
+    <div class="editor-actions"><button id="cancelDeleteButton" type="button">Annulla</button><button id="confirmDeleteButton" type="button" class="danger-button">Elimina</button></div>
+  </dialog>
+  <footer class="footer">
+    <span id="status" role="status">Pronto</span>
+    <button id="reloadPanelButton" type="button" class="reload-button">Ricarica pannello</button>
+  </footer>
+  <script src="CSInterface.js"></script>
+  <script src="swatch-data.js"></script>
+  <script src="panel.js"></script>
+</body>
+</html>

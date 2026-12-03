@@ -1,0 +1,8 @@
+.DS_Store
+._*
+*.bak
+*.tmp
+*.log
+.env
+.env.*
+node_modules/
